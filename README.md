@@ -1,56 +1,65 @@
 # DataLens – From Raw Data to Smart Insights
 
-Mini-projet d'analyse de données avec Python, organisé en deux modules :
-- **TP8 – Exploratory Data Analysis (EDA)** : exploration, nettoyage, transformation et analyse statistique.
-- **TP9 – Data Visualization** : visualisation et communication des résultats.
+## About the Project
 
-## Technologies
-Python, Pandas, NumPy, Matplotlib, Seaborn et Jupyter.
+DataLens is a collaborative Data Analytics project developed as part of our Advanced Python coursework at the National School of Applied Sciences of Kenitra (ENSAK).
 
-## Structure
+The project focuses on exploring, cleaning, analyzing, and visualizing datasets using Python.
+
+Our goal is to transform raw data into meaningful insights through data analysis and visualization techniques.
+
+## Project Objectives
+
+- Explore datasets using Python.
+- Clean and prepare raw data.
+- Perform Exploratory Data Analysis (EDA).
+- Apply data analysis techniques using Pandas and NumPy.
+- Create meaningful visualizations.
+- Interpret results and communicate insights.
+
+## Project Structure
+
 ```text
 DataLens/
+│
+├── Exploratory_Data_Analysis/
+│   ├── notebooks/
+│   └── src/
+│
+├── Data_Visualization/
+│   ├── notebooks/
+│   └── src/
+│
 ├── datasets/
-├── TP8_Exploratory_Data_Analysis/
-│   ├── notebooks/
-│   └── src/
-├── TP9_Data_Visualization/
-│   ├── notebooks/
-│   └── src/
 ├── reports/
 ├── presentation/
 ├── requirements.txt
 └── README.md
 ```
 
-## Installation
-```bash
-python -m venv .venv
-```
-Windows :
-```bash
-.venv\Scripts\activate
-```
-macOS/Linux :
-```bash
-source .venv/bin/activate
-```
-Puis :
-```bash
-pip install -r requirements.txt
-```
+## Technologies Used
 
-## Données
-Placez les CSV du cours dans `datasets/`. Vérifiez les conditions de partage avant de publier les datasets sur GitHub.
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
-## Avancement
-- [ ] TP8 : EDA sur Netflix
-- [ ] TP9 : visualisations (à compléter après réception de l'énoncé et du dataset)
-- [ ] Dashboard / fonctionnalités interactives (selon les consignes)
-- [ ] Rapport et présentation
+## Team Members
 
-## Équipe
-- Safa Saaidi
-- Aya
+| Name | Role |
+|---|---|
+| Safa Saaidi | Data Analysis |
+| Aya Belghazi | Data Analysis |
+| Chaimae Ghonim | Data Analysis |
 
-> Squelette de départ : le contenu détaillé du TP9 sera ajouté après réception de son énoncé et de son dataset.
+## Academic Context
+
+First-Year Engineering Cycle – Computer Science  
+ENSA Kenitra  
+Advanced Python Course
+
+---
+
+*DataLens – Turning Data into Insights.*
